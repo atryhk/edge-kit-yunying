@@ -1,0 +1,18 @@
+{
+  "name": "codeflow",
+  "version": "1.0.0",
+  "description": "CodeFlow visual development platform",
+  "main": "index.js",
+  "author": "",
+  "repository": "",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "DRY_RUN=1 node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

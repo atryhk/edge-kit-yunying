@@ -1,0 +1,53 @@
+{
+  "source_repo": "atryhk/yunying",
+  "source_commit": "27c5b69",
+  "actions_run": 49108235144,
+  "note": "Synced via vault credential by assistant; dist/state.json from dry-run excluded (runtime state must not publish). Signing key still placeholder, update channel frozen until real Ed25519 key provisioned.",
+  "files": [
+    {
+      "path": "engine/engine-linux-amd64",
+      "size": 18530428,
+      "sha256": "9903a6cf5c472af8ecf2ff80e9ebefaf5aad6cc1fb5d389f21bc62f2e44bd395"
+    },
+    {
+      "path": "engine/engine-linux-amd64.sha256",
+      "size": 92,
+      "sha256": "0d2a439cb85a8818a82e8b43ca7fae66fa804310d7ce4d25e3b76b039674a426"
+    },
+    {
+      "path": "engine/engine-linux-arm64",
+      "size": 16777340,
+      "sha256": "b4611b9fe07cfdbc8a4eeb109eb11ef74186891e435c264436df1d2f88023369"
+    },
+    {
+      "path": "engine/engine-linux-arm64.sha256",
+      "size": 92,
+      "sha256": "76a4e31f3b55c900a35c34e028f309b6e464e7a8c5813cdbcafcd09506b7a09f"
+    },
+    {
+      "path": "dist/Dockerfile",
+      "size": 192,
+      "sha256": "bec2c8a6159a66ad5b59ac7e558a64b8975a6b1e10fd971415baac0d9040b1ec"
+    },
+    {
+      "path": "dist/README.md",
+      "size": 3111,
+      "sha256": "a07aa94947e26e0da6fec5055b19748638ce7e88bd2982b59df3dddbd645a466"
+    },
+    {
+      "path": "dist/index.js",
+      "size": 123277,
+      "sha256": "c02c486753f62842eb03e719d6a58e89cac8bb8233118d470133d008423451e4"
+    },
+    {
+      "path": "dist/package.json",
+      "size": 370,
+      "sha256": "a8c39ebf8bc1e2cfa50590a95ee47988fce8ef076bc645a740dc139a9661ba86"
+    },
+    {
+      "path": "dist/resource-lock.json",
+      "size": 93,
+      "sha256": "fa05955345bdf7f9dfeeb55e9283e3238ab5c84591cf21bf828f5a555f1d08a1"
+    }
+  ]
+}
